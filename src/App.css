@@ -1,0 +1,276 @@
+:root {
+  --primary: #ee4d2d;
+  /* Shopee Orange */
+  --primary-hover: #f05d40;
+  --bg-body: #f5f5f5;
+  --white: #ffffff;
+  --text-main: #222222;
+  --text-muted: #757575;
+  --border-light: #e8e8e8;
+  --price-color: #ee4d2d;
+  --shadow-sm: 0 1px 1px 0 rgba(0, 0, 0, .05);
+  --shadow-md: 0 1px 20px 0 rgba(0, 0, 0, .05);
+}
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header */
+.header {
+  background: var(--white);
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.user-badge {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  background: #f8f8f8;
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+/* Flash Sale Title Bar */
+.flash-sale-bar {
+  background: var(--white);
+  margin-top: 1.5rem;
+  padding: 15px 20px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.flash-sale-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.flash-sale-title h2 {
+  margin: 0;
+  color: var(--primary);
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.countdown {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.time-box {
+  background: #000;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+/* Actions */
+.btn {
+  padding: 10px 20px;
+  border-radius: 2px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: opacity 0.2s;
+  text-transform: capitalize;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  border-color: rgba(0, 0, 0, .09);
+  background: #fff;
+  color: #555;
+}
+
+.btn-outline:hover {
+  background: rgba(0, 0, 0, .02);
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+/* Product Card */
+.product-card {
+  background: var(--white);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: transform 0.1s;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-sm);
+}
+
+.product-card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+  z-index: 1;
+}
+
+.product-img-wrapper {
+  width: 100%;
+  padding-top: 100%;
+  /* 1:1 Aspect Ratio */
+  position: relative;
+  background: #fcfcfc;
+}
+
+.product-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.product-info {
+  padding: 10px;
+}
+
+.product-name {
+  font-size: 0.75rem;
+  line-height: 14px;
+  height: 28px;
+  /* 2 lines */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  margin-bottom: 10px;
+}
+
+.product-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 5px;
+}
+
+.price-currency {
+  font-size: 0.75rem;
+  color: var(--primary);
+}
+
+.price-value {
+  font-size: 1.125rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.product-stock-bar {
+  height: 16px;
+  background: #ffbdaf;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.stock-fill {
+  position: absolute;
+  height: 100%;
+  background: linear-gradient(90deg, #ff785d, #ff3000);
+  border-radius: 8px;
+}
+
+.stock-text {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 0.625rem;
+  color: #fff;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  z-index: 1;
+}
+
+.add-btn-hover {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: var(--primary);
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.product-card:hover .add-btn-hover {
+  opacity: 1;
+}
+
+/* Empty State */
+.empty-state {
+  background: var(--white);
+  padding: 60px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-state p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
